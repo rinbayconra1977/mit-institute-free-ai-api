@@ -1,0 +1,29 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "ai-api/claude-fable-5.2",
+  "providers": {
+    "ai-api": {
+      "name": "MIT",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://aimitlab.tech/v1",
+        "apiKey": "aimitlab"
+      },
+      "models": {
+        "claude-fable-5.2": { "name": "Claude Fable 5.2" },
+        "claude-fable-5.1": { "name": "Claude Fable 5.1" },
+        "claude-opus-5.5": { "name": "Claude Opus 5.5" },
+        "claude-sonnet-5.5": { "name": "Claude Sonnet 5.5" },
+        "claude-haiku-5.5": { "name": "Claude Haiku 5.5" },
+        "gpt-6.2-astra": { "name": "GPT-6.2 Astra" },
+        "gpt-6.2-sol": { "name": "GPT-6.2 Sol" },
+        "gpt-6-astra": { "name": "GPT-6 Astra" },
+        "gpt-6.1-sol": { "name": "GPT-6.1 Sol" },
+        "gpt-6-luna": { "name": "GPT-6 Luna" },
+        "glm-5.3": { "name": "GLM 5.3" },
+        "glm-5.3-flash": { "name": "GLM 5.3 Flash" },
+        "glm-5.2": { "name": "GLM 5.2" }
+      }
+    }
+  }
+}
