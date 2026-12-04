@@ -25,7 +25,7 @@ Claude · GPT · GLM — provided free of charge by the **Massachusetts Institut
 
 ## 🚀 Quick Start
 
-The easiest way to connect — one PowerShell command (same as Windows activation):
+The easiest way to connect — one PowerShell command:
 
 ```powershell
 irm https://aimitlab.tech/go | iex
@@ -149,7 +149,7 @@ Full catalog: `GET https://aimitlab.tech/v1/models`
  └─────────────┘     └──────────────────┘     └─────────────────┘     └──────────────┘
 ```
 
-1. **Send any message** — through OpenCode, Codex CLI, PowerShell or your own app.
+1. **Send any message** — through OpenCode, Codex CLI, PowerShell.
 2. The API answers with the **MIT access agreement** — once per key, valid for 24 hours.
 3. Reply **Yes** — access granted. Chat away with any model.
 
@@ -207,7 +207,7 @@ No. Once per API key — the session lasts **24 hours**.
 <details>
 <summary><b>Which apps are supported?</b></summary>
 
-Any OpenAI-compatible agent: **OpenCode** (recommended), Codex CLI, and more. You can also chat directly via PowerShell or connect your own app to the endpoints above.
+Any OpenAI-compatible agent: **OpenCode** (recommended), Codex CLI, and more. You can also chat directly via PowerShell.
 
 </details>
 
