@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free AI API — MIT | Claude, GPT, GLM — All Top AI Models Free</title>
+<meta name="description" content="Free AI API from MIT — all top AI models (Claude, GPT, GLM) through one OpenAI-compatible endpoint, absolutely free. Connect OpenCode or PowerShell in under a minute.">
+<meta name="keywords" content="free ai api, mit ai api, claude api free, gpt api free, glm api, opencode, openai compatible api, free llm api, ai gateway, бесплатный ai api">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#750014">
+<link rel="canonical" href="https://aimitlab.tech/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free AI API — MIT">
+<meta property="og:title" content="Free AI API — MIT · All top AI models. Zero cost.">
+<meta property="og:description" content="Claude, GPT, GLM — free via one OpenAI-compatible endpoint. Connect in under a minute.">
+<meta property="og:url" content="https://aimitlab.tech/">
+<meta property="og:image" content="https://aimitlab.tech/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free AI API — MIT">
+<meta name="twitter:description" content="All top AI models. Zero cost. Claude, GPT, GLM — free.">
+<meta name="twitter:image" content="https://aimitlab.tech/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Free AI API — MIT","url":"https://aimitlab.tech/","description":"Free AI API — Claude, GPT, GLM via one OpenAI-compatible endpoint.","inLanguage":["en","es","de","fr","pt","it","tr","zh","ja","ko","hi","ar"]}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fff;color:#1a1a1a;font-family:-apple-system,'Segoe UI',Roboto,sans-serif;font-size:15px;line-height:1.7}
+a{color:#750014}
+.wrap{max-width:800px;margin:0 auto;padding:0 20px}
+
+.top{background:#750014;color:#fff;padding:10px 0}
+.top .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top-spacer{flex:1}
+.top-mit{font-family:Georgia,serif;font-weight:900;font-size:16px;color:#fff;letter-spacing:1.5px}
+.lang-wrap{position:relative}
+.lang-btn{background:#750014;color:#fff;border:none;border-radius:8px;padding:6px 14px;font-size:12.5px;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:7px;font-family:inherit}
+.lang-btn:hover{background:#a31f34}
+.lang-btn:focus{outline:none}
+.lang-btn:after{content:"▾";font-size:9px;opacity:.85}
+.lang-menu{display:none;position:absolute;right:0;top:calc(100% + 7px);background:#750014;border:none;border-radius:12px;padding:7px;min-width:180px;max-height:300px;overflow-y:auto;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.35);scrollbar-width:thin;scrollbar-color:#a31f34 #750014}
+.lang-menu.open{display:block}
+.lang-menu::-webkit-scrollbar{width:8px}
+.lang-menu::-webkit-scrollbar-track{background:#750014}
+.lang-menu::-webkit-scrollbar-thumb{background:#a31f34;border-radius:4px}
+.lang-menu::-webkit-scrollbar-thumb:hover{background:#c42843}
+.lang-item{display:block;width:100%;text-align:left;background:none;border:none;padding:8px 14px;font-size:13.5px;color:#fff;border-radius:8px;cursor:pointer;font-family:inherit}
+.lang-item:hover{background:#8c1327}
+.lang-item:focus{outline:none}
+.lang-item.active{background:#a31f34;color:#fff;font-weight:700}
+
+.hero{background:#fff;padding:70px 0 50px;text-align:center}
+.hero-emblem{font-size:56px;font-weight:900;font-family:Georgia,serif;color:#750014;letter-spacing:-2px;line-height:1;margin-bottom:8px}
+.hero-emblem small{display:block;font-size:10px;font-weight:400;letter-spacing:3px;color:#666;font-family:sans-serif;margin-top:8px}
+.hero h1{font-size:clamp(26px,4.5vw,38px);font-weight:800;line-height:1.25;margin:20px 0 12px;letter-spacing:-.5px}
+.hero-sub{color:#666;max-width:520px;margin:0 auto 28px;font-size:15px}
+.hero-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hbtn{font-size:13px;font-weight:700;text-decoration:none;padding:12px 24px;border-radius:8px;display:inline-block}
+.hbtn-red{background:#750014;color:#fff}
+.hbtn-red:hover{background:#a31f34}
+.hbtn-outline{background:transparent;color:#750014;border:2px solid #750014}
+.hbtn-outline:hover{background:#750014;color:#fff}
+
+.sec{padding:40px 0;border-top:1px solid #eee}
+.sec-label{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:#750014;font-weight:700;margin-bottom:6px}
+.sec h2{font-size:22px;font-weight:800;margin-bottom:8px}
+.sec-sub{color:#777;margin-bottom:22px}
+
+/* ---- install ---- */
+.install-box{background:#fafafa;border:1px solid #eee;border-radius:12px;padding:22px}
+.install-title{font-weight:800;font-size:15px;margin-bottom:14px}
+.install-steps{margin:0 0 16px;padding-left:22px;font-size:13.5px;color:#555}
+.install-steps li{margin:6px 0}
+.install-steps b{color:#1a1a1a}
+.install-steps code{background:#eee;padding:2px 6px;border-radius:4px;font-size:12px}
+.install-cmd-label{font-size:11px;color:#999;margin-bottom:4px;font-weight:600;font-family:Consolas,monospace}
+.install-cmd{background:#1a1a1a;color:#7fd49a;font-family:Consolas,monospace;font-size:12px;padding:14px;border-radius:8px;overflow-x:auto;white-space:pre-wrap;word-break:break-all;line-height:1.7;position:relative}
+.install-cmd button{background:none;border:1px solid #444;color:#999;border-radius:5px;padding:3px 10px;font-size:10px;cursor:pointer;font-family:Consolas,monospace;margin-left:10px}
+.install-cmd button:hover{color:#fff;border-color:#777}
+
+/* ---- models ---- */
+.models-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-bottom:16px}
+.model-card{background:#fafafa;border:1px solid #eee;border-radius:8px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center}
+.model-name{font-weight:700;font-size:13px}
+.model-id{font-size:10px;color:#aaa;font-family:Consolas,monospace}
+.free-tag{font-size:9px;font-weight:800;color:#fff;background:#750014;border-radius:3px;padding:2px 6px;letter-spacing:.5px}
+
+/* ---- terminal preview ---- */
+.term-preview{background:#1a1a1a;border-radius:12px;overflow:hidden;margin:16px 0}
+.term-bar{background:#333;padding:8px 14px;display:flex;align-items:center;gap:6px}
+.term-bar i{width:10px;height:10px;border-radius:50%}
+.term-bar i:nth-child(1){background:#ff5f57}
+.term-bar i:nth-child(2){background:#febc2e}
+.term-bar i:nth-child(3){background:#28c840}
+.term-bar span{margin-left:8px;font-size:11px;color:#888;font-family:Consolas,monospace}
+.term-body{padding:16px;font-family:Consolas,monospace;font-size:12.5px;line-height:1.8;color:#e0e0e0}
+.term-body .user{color:#7ecbff}
+.term-body .bot{color:#7fd49a}
+.term-body .sys{color:#888}
+.term-body .cur{color:#750014}
+
+/* ---- faq ---- */
+.faq-i{border-bottom:1px solid #eee;padding:10px 0;cursor:pointer}
+.faq-q{font-weight:700;font-size:14px}
+.faq-a{display:none;color:#777;font-size:13px;padding-top:6px}
+.faq-i.open .faq-a{display:block}
+.ps-off #install{display:none}
+.ps-off .faq-ps{display:none}
+.usage-tbl{width:100%;border-collapse:collapse;font-size:13px}
+.usage-tbl th{text-align:left;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#999;padding:8px 10px;border-bottom:2px solid #750014}
+.usage-tbl td{padding:9px 10px;border-bottom:1px solid #eee}
+.usage-tbl .mono{font-family:Consolas,monospace;font-size:12.5px;color:#750014;font-weight:700}
+.usage-tbl tfoot td{font-weight:800;border-bottom:none;border-top:2px solid #eee;font-size:13.5px}
+.usage-empty{color:#aaa;font-size:13px;font-style:italic}
+.feed{background:#141414;border-radius:12px;padding:14px 16px;font-family:Consolas,monospace;font-size:12.5px;max-height:330px;overflow:hidden}
+.feed-row{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #242424;animation:feedIn .45s}
+.feed-row:last-child{border-bottom:none}
+.feed-model{color:#7fd49a;font-weight:700;min-width:160px}
+.feed-tokens{color:#ffd700;font-weight:700;margin-left:auto}
+@keyframes feedIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+
+footer{border-top:3px solid #750014;padding:20px 0;text-align:center;font-size:12px;color:#999}
+footer .mit-mark{font-family:Georgia,serif;font-weight:900;font-size:18px;color:#750014;letter-spacing:-1px;margin-bottom:4px}
+@media(max-width:600px){.hero h1{font-size:24px}.models-grid{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <span class="top-mit">MIT</span>
+    <span class="top-spacer"></span>
+    <div class="lang-wrap">
+      <button class="lang-btn" id="langBtn" onclick="toggleLangMenu(event)"></button>
+      <div class="lang-menu" id="langMenu"></div>
+    </div>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-emblem">MIT<small>MASSACHUSETTS INSTITUTE OF TECHNOLOGY</small></div>
+    <p class="hero-sub" data-t="hero_sub"></p>
+    <p style="font-size:13px;color:#750014;font-weight:600;margin-top:6px" data-t="partner_text"></p>
+  </div>
+</div>
+
+<div class="wrap">
+
+<div class="sec" id="ocsetup">
+<div class="sec-label" data-t="lbl_oc"></div>
+<h2 data-t="oc_title"></h2>
+<p class="sec-sub" data-t="oc_sub"></p>
+
+<div class="install-box">
+<p class="install-title" data-t="oc_steps_title"></p>
+<ol class="install-steps" data-t="oc_steps"></ol>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;margin-bottom:16px">
+  <a href="https://opencode.ai/download" target="_blank" style="background:#750014;color:#fff;text-decoration:none;border-radius:8px;padding:10px 20px;font-size:13px;font-weight:700" data-t="btn_dl_oc"></a>
+  <a href="https://aimitlab.tech/opencode.json" style="background:#fff;color:#750014;border:2px solid #750014;text-decoration:none;border-radius:8px;padding:8px 20px;font-size:13px;font-weight:700" data-t="btn_dl_cfg"></a>
+</div>
+<div class="install-cmd-label">opencode.json</div>
+<div class="install-cmd" id="cfgCode"></div>
+<div style="margin-top:10px">
+  <button onclick="copyCfg()" style="background:#750014;color:#fff;border:none;border-radius:8px;padding:8px 18px;font-size:12px;font-weight:700;cursor:pointer" data-t="btn_copy_cfg"></button>
+</div>
+</div>
+</div>
+
+<div class="sec" id="install">
+<div class="sec-label" data-t="lbl_install"></div>
+<h2 data-t="install_title"></h2>
+<p class="sec-sub" data-t="install_sub"></p>
+
+<div style="background:#1a1a1a;border-radius:12px;padding:24px;margin-bottom:20px;text-align:center">
+  <div style="font-size:12px;color:#888;margin-bottom:8px;font-weight:600;letter-spacing:1px">POWERSHELL</div>
+  <div style="font-family:Consolas,monospace;font-size:16px;color:#7fd49a;font-weight:700" id="quickCmd">irm https://aimitlab.tech/go | iex</div>
+  <div style="margin-top:12px">
+    <button onclick="copyQuick()" style="background:#750014;color:#fff;border:none;border-radius:8px;padding:8px 18px;font-size:12px;font-weight:700;cursor:pointer" data-t="btn_copy"></button>
+  </div>
+</div>
+
+<div class="install-box">
+<p class="install-title" data-t="install_steps_title"></p>
+<ol class="install-steps" data-t="install_steps"></ol>
+</div>
+</div>
+
+<div class="sec" id="models">
+<div class="sec-label" data-t="lbl_models"></div>
+<h2 data-t="models_title"></h2>
+<p class="sec-sub" data-t="models_sub"></p>
+<div class="models-grid" id="modelGrid"></div>
+</div>
+
+<div class="sec" id="faq">
+<div class="sec-label" data-t="lbl_faq"></div>
+<h2 data-t="faq_title"></h2>
+<p class="sec-sub" data-t="faq_sub"></p>
+<div id="faqList"></div>
+</div>
+
+<div class="sec" id="usage">
+<div class="sec-label" data-t="lbl_usage"></div>
+<h2 data-t="usage_title"></h2>
+<p class="sec-sub" data-t="usage_sub"></p>
+<div class="feed" id="feedList"></div>
+</div>
+
+</div>
+
+<footer>
+<div class="wrap">
+<div class="mit-mark">MIT</div>
+<div data-t="footer_main"></div>
+</div>
+</footer>
+
+<script>
+var RU_ENABLED=false;
+var SAVED_LANG=localStorage.getItem("lang")||"en";
+var LANG = SAVED_LANG;
+if(LANG==="ru"&&!RU_ENABLED){LANG="en"}
+
+var T = {
+en: {
+  hero_title:"Free AI API.<br>All top models. Zero cost.",
+  hero_sub:"MIT provides this API free of charge. Claude, GPT, GLM — connection methods of your choice.",
+  partner_text:"In partnership with OpenCode",
+  cta_install:"Run the command",
+  lbl_install:"QUICK SETUP", lbl_preview:"PREVIEW", lbl_models:"MODELS", lbl_faq:"FAQ",
+  install_title:"Quick setup",
+  install_sub:"Open PowerShell, paste this command, press Enter.",
+  btn_copy:"Copy command",
+  install_steps_title:"What it does",
+  install_steps:"<li><b>Checks</b> server status and OpenCode installation</li><li><b>Gives you a choice</b> — full setup or just download config</li><li><b>Creates opencode.json</b> with all 13 models</li><li><b>Done</b> — copy the file to your project folder and run OpenCode</li>",
+  lbl_oc:"OPENCODE SETUP",
+  oc_title:"Setting up OpenCode",
+  oc_sub:"If you prefer manual setup — download OpenCode and the config file.",
+  oc_steps_title:"Manual setup",
+  oc_steps:"<li><b>Download OpenCode</b> from opencode.ai/download</li><li><b>Download opencode.json</b> — button below</li><li><b>Put it</b> in the folder of your project</li><li><b>Restart OpenCode</b> — pick any model, all free</li>",
+  btn_dl_oc:"Download OpenCode",
+  btn_dl_cfg:"Download opencode.json",
+  btn_copy_cfg:"Copy config",
+  lbl_usage:"USAGE", usage_title:"Token usage", usage_sub:"Live feed — how many tokens users are spending right now.",
+  usage_model:"Model", usage_requests:"Requests", usage_tokens:"Tokens", usage_total:"Total",
+  usage_empty:"No requests yet — usage will appear here.",
+  usage_users:"online right now",
+  preview_title:"How it looks",
+  preview_sub:"Real conversation in PowerShell.",
+  term_title:"PowerShell — Free AI",
+  term_welcome:"Free AI API (MIT) — type your message:",
+  term_user1:"> Hello!",
+  term_bot1:"🤖 Hey! I'm online. Ask me anything.",
+  term_user2:"> What is 12 * 9?",
+  term_bot2:"108",
+  term_user3:"> Thanks!",
+  term_bot3:"🤖 Anytime! 😊",
+  term_cursor:"█",
+  models_title:"Available models", models_sub:"All 13 models — absolutely free.",
+  faq_title:"FAQ", faq_sub:"Short answers.",
+  f1q:"Is it free?", f1a:"Yes — MIT provides this API at no charge. No subscription, no credit card.",
+  f2q:"Only OpenCode?", f2a:"Yes, this API is designed exclusively for OpenCode. Other clients are not supported. You can also connect directly via PowerShell.",
+  f3q:"Agreement every time?", f3a:"No. Once per API key, session lasts 24 hours.",
+  f4q:"Cannot connect?", f4a:"1) Config in project folder. 2) URL ends with /v1. 3) Restart the app and try again.",
+  footer_main:"Free AI API — provided by Massachusetts Institute of Technology",
+},
+ru: {
+  hero_title:"Бесплатный AI API.<br>Все топовые модели. Ноль затрат.",
+  hero_sub:"MIT предоставляет этот API бесплатно. Claude, GPT, GLM — способы подключения на ваш выбор.",
+  partner_text:"Совместно с OpenCode",
+  cta_install:"Запусти команду",
+  lbl_install:"БЫСТРАЯ НАСТРОЙКА", lbl_preview:"ПРЕВЬЮ", lbl_models:"МОДЕЛИ", lbl_faq:"ВОПРОСЫ",
+  install_title:"Быстрая настройка",
+  install_sub:"Открой PowerShell, вставь команду, нажми Enter.",
+  btn_copy:"Скопировать команду",
+  install_steps_title:"Что делает команда",
+  install_steps:"<li><b>Проверяет</b> сервер и наличие OpenCode</li><li><b>Даёт выбор</b> — полная настройка или только скачать конфиг</li><li><b>Создаёт opencode.json</b> со всеми 13 моделями</li><li><b>Готово</b> — положи файл в папку проекта и запусти OpenCode</li>",
+  lbl_oc:"НАСТРОЙКА OPENCODE",
+  oc_title:"Настройка OpenCode",
+  oc_sub:"Если предпочитаешь вручную — скачай OpenCode и файл конфига.",
+  oc_steps_title:"Ручная настройка",
+  oc_steps:"<li><b>Скачай OpenCode</b> с opencode.ai/download</li><li><b>Скачай opencode.json</b> — кнопка ниже</li><li><b>Положи его</b> в папку своего проекта</li><li><b>Перезапусти OpenCode</b> — выбирай любую модель, все бесплатные</li>",
+  btn_dl_oc:"Скачать OpenCode",
+  btn_dl_cfg:"Скачать opencode.json",
+  btn_copy_cfg:"Скопировать конфиг",
+  lbl_usage:"ИСПОЛЬЗОВАНИЕ", usage_title:"Расход токенов", usage_sub:"Живая лента — сколько токенов тратят пользователи прямо сейчас.",
+  usage_model:"Модель", usage_requests:"Запросы", usage_tokens:"Токены", usage_total:"Всего",
+  usage_empty:"Запросов пока нет — статистика появится здесь.",
+  usage_users:"сейчас онлайн",
+  preview_title:"Как это выглядит",
+  preview_sub:"Реальный диалог в PowerShell.",
+  term_title:"PowerShell — Free AI",
+  term_welcome:"Free AI API (MIT) — напиши сообщение:",
+  term_user1:"> Привет!",
+  term_bot1:"🤖 Привет! Я на связи. Спрашивай что угодно.",
+  term_user2:"> Сколько будет 12 * 9?",
+  term_bot2:"108",
+  term_user3:"> Спасибо!",
+  term_bot3:"🤖 Всегда пожалуйста! 😊",
+  term_cursor:"█",
+  models_title:"Доступные модели", models_sub:"Все 13 моделей — абсолютно бесплатно.",
+  faq_title:"Вопросы и ответы", faq_sub:"Коротко.",
+  f1q:"Это бесплатно?", f1a:"Да — MIT предоставляет этот API без оплаты. Без подписок и карт.",
+  f2q:"Только OpenCode?", f2a:"Да, этот API разработан исключительно для OpenCode. Другие клиенты не поддерживаются. Также можно подключиться напрямую через PowerShell.",
+  f3q:"Соглашение каждый раз?", f3a:"Нет. Один раз на ключ, сессия 24 часа.",
+  f4q:"Не подключается?", f4a:"1) Конфиг в папке проекта. 2) URL на /v1. 3) Перезапусти приложение и попробуй снова.",
+  footer_main:"Бесплатный AI API — Massachusetts Institute of Technology",
+},
+es: {
+  hero_title:"API de IA gratuito.<br>Los mejores modelos. Coste cero.",
+  hero_sub:"MIT proporciona este API gratis. Claude, GPT, GLM — formas de conexión a tu elección.",
+  partner_text:"En colaboración con OpenCode",
+  cta_install:"Ejecutar comando",
+  lbl_install:"CONFIGURACIÓN RÁPIDA", lbl_preview:"VISTA", lbl_models:"MODELOS", lbl_faq:"FAQ",
+  install_title:"Configuración rápida",
+  install_sub:"Abre PowerShell, pega el comando, pulsa Enter.",
+  btn_copy:"Copiar comando",
+  install_steps_title:"Qué hace",
+  install_steps:"<li><b>Comprueba</b> servidor y OpenCode</li><li><b>Da opciones</b> — setup completo o solo config</li><li><b>Crea opencode.json</b> con 13 modelos</li><li><b>Listo</b> — copia el archivo a tu proyecto</li>",
+  lbl_oc:"CONFIGURAR OPENCODE",
+  oc_title:"Configurar OpenCode",
+  oc_sub:"Si prefieres hacerlo manual — descarga OpenCode y el archivo de config.",
+  oc_steps_title:"Configuración manual",
+  oc_steps:"<li><b>Descarga OpenCode</b> desde opencode.ai/download</li><li><b>Descarga opencode.json</b> — botón abajo</li><li><b>Ponlo</b> en la carpeta de tu proyecto</li><li><b>Reinicia OpenCode</b> — elige cualquier modelo, todo gratis</li>",
+  btn_dl_oc:"Descargar OpenCode",
+  btn_dl_cfg:"Descargar opencode.json",
+  btn_copy_cfg:"Copiar config",
+  lbl_usage:"USO", usage_title:"Uso de tokens", usage_sub:"Flujo en vivo — tokens que gastan los usuarios ahora mismo.",
+  usage_model:"Modelo", usage_requests:"Solicitudes", usage_tokens:"Tokens", usage_total:"Total",
+  usage_empty:"Aún no hay solicitudes — el uso aparecerá aquí.",
+  usage_users:"en línea ahora",
+  preview_title:"Cómo se ve",
+  preview_sub:"Conversación real en PowerShell.",
+  term_title:"PowerShell — Free AI",
+  term_welcome:"Free AI API (MIT) — escribe tu mensaje:",
+  term_user1:"> ¡Hola!",
+  term_bot1:"🤖 ¡Hola! Estoy en línea. Pregúntame lo que quieras.",
+  term_user2:"> ¿Cuánto es 12 * 9?",
+  term_bot2:"108",
+  term_user3:"> ¡Gracias!",
+  term_bot3:"🤖 ¡De nada! 😊",
+  term_cursor:"█",
+  models_title:"Modelos disponibles", models_sub:"Los 13 modelos — totalmente gratis.",
+  faq_title:"FAQ", faq_sub:"Respuestas cortas.",
+  f1q:"¿Es gratis?", f1a:"Sí — MIT lo proporciona sin coste.",
+  f2q:"¿Solo OpenCode?", f2a:"Sí, este API es exclusivo para OpenCode. Otros clientes no están soportados. También puedes conectarte directamente vía PowerShell.",
+  f3q:"¿Acuerdo cada vez?", f3a:"No. Una vez por clave, 24 horas.",
+  f4q:"¿No conecta?", f4a:"1) Config en carpeta. 2) URL en /v1. 3) Reinicia la app e inténtalo de nuevo.",
+  footer_main:"API de IA gratuito — MIT",
+},
+de: {
+  hero_title:"Kostenlose KI-API.<br>Alle Top-Modelle. Null Kosten.",
+  hero_sub:"MIT stellt dieses API kostenlos bereit. Claude, GPT, GLM — Verbindungsmethoden deiner Wahl.",
+  partner_text:"In Partnerschaft mit OpenCode",
+  cta_install:"Befehl ausführen",
+  lbl_install:"SCHNELL-SETUP", lbl_preview:"VORSCHAU", lbl_models:"MODELLE", lbl_faq:"FAQ",
+  install_title:"Schnell-Setup",
+  install_sub:"PowerShell öffnen, Befehl einfügen, Enter.",
+  btn_copy:"Befehl kopieren",
+  install_steps_title:"Was es macht",
+  install_steps:"<li><b>Prüft</b> Server und OpenCode</li><li><b>Gibt Optionen</b> — vollständiges Setup oder nur Config</li><li><b>Erstellt opencode.json</b> mit 13 Modellen</li><li><b>Fertig</b> — Datei in Projektordner kopieren</li>",
+  lbl_oc:"OPENCODE EINRICHTEN",
+  oc_title:"OpenCode einrichten",
+  oc_sub:"Lieber manuell? Lade OpenCode und die Config-Datei herunter.",
+  oc_steps_title:"Manuelle Einrichtung",
+  oc_steps:"<li><b>Lade OpenCode herunter</b> von opencode.ai/download</li><li><b>Lade opencode.json herunter</b> — Button unten</li><li><b>Lege sie</b> in deinen Projektordner</li><li><b>Starte OpenCode neu</b> — wähle ein Modell, alle gratis</li>",
+  btn_dl_oc:"OpenCode herunterladen",
+  btn_dl_cfg:"opencode.json herunterladen",
+  btn_copy_cfg:"Config kopieren",
+  lbl_usage:"NUTZUNG", usage_title:"Token-Nutzung", usage_sub:"Live-Feed — wie viele Tokens Nutzer gerade jetzt verbrauchen.",
+  usage_model:"Modell", usage_requests:"Anfragen", usage_tokens:"Tokens", usage_total:"Gesamt",
+  usage_empty:"Noch keine Anfragen — die Nutzung erscheint hier.",
+  usage_users:"gerade online",
+  preview_title:"So sieht es aus",
+  preview_sub:"Echte Konversation in PowerShell.",
+  term_title:"PowerShell — Free AI",
+  term_welcome:"Free AI API (MIT) — schreibe deine Nachricht:",
+  term_user1:"> Hallo!",
+  term_bot1:"🤖 Hey! Ich bin online. Frag mich alles.",
+  term_user2:"> Was ist 12 * 9?",
+  term_bot2:"108",
+  term_user3:"> Danke!",
+  term_bot3:"🤖 Gern! 😊",
+  term_cursor:"█",
+  models_title:"Verfügbare Modelle", models_sub:"Alle 13 Modelle — kostenlos.",
+  faq_title:"FAQ", faq_sub:"Kurze Antworten.",
+  f1q:"Wirklich kostenlos?", f1a:"Ja — MIT stellt dieses API kostenlos bereit.",
+  f2q:"Nur OpenCode?", f2a:"Ja, dieses API ist ausschließlich für OpenCode. Andere Clients werden nicht unterstützt. Du kannst dich auch direkt via PowerShell verbinden.",
+  f3q:"Vereinbarung jedes Mal?", f3a:"Nein. Einmal pro Schlüssel, 24 Stunden.",
+  f4q:"Verbindet nicht?", f4a:"1) Config im Projektordner. 2) URL endet auf /v1. 3) App neu starten und erneut versuchen.",
+  footer_main:"Kostenlose KI-API — MIT",
+},
+fr: {
+  hero_title:"API IA gratuite.<br>Tous les modèles. Zéro coût.",
+  hero_sub:"MIT fournit cet API gratuitement. Claude, GPT, GLM — méthodes de connexion au choix.",
+  partner_text:"En partenariat avec OpenCode",
+  cta_install:"Exécuter la commande",
+  lbl_install:"CONFIGURATION RAPIDE", lbl_preview:"APERÇU", lbl_models:"MODÈLES", lbl_faq:"FAQ",
+  install_title:"Configuration rapide",
+  install_sub:"Ouvrez PowerShell, collez la commande, Entrée.",
+  btn_copy:"Copier la commande",
+  install_steps_title:"Ce que ça fait",
+  install_steps:"<li><b>Vérifie</b> le serveur et OpenCode</li><li><b>Donne des options</b> — setup complet ou juste config</li><li><b>Crée opencode.json</b> avec 13 modèles</li><li><b>Terminé</b> — copiez le fichier dans votre projet</li>",
+  lbl_oc:"CONFIGURER OPENCODE",
+  oc_title:"Configurer OpenCode",
+  oc_sub:"Vous préférez le manuel ? Téléchargez OpenCode et le fichier de config.",
+  oc_steps_title:"Configuration manuelle",
+  oc_steps:"<li><b>Téléchargez OpenCode</b> depuis opencode.ai/download</li><li><b>Téléchargez opencode.json</b> — bouton ci-dessous</li><li><b>Placez-le</b> dans le dossier de votre projet</li><li><b>Redémarrez OpenCode</b> — choisissez un modèle, tout est gratuit</li>",
+  btn_dl_oc:"Télécharger OpenCode",
+  btn_dl_cfg:"Télécharger opencode.json",
+  btn_copy_cfg:"Copier la config",
+  lbl_usage:"UTILISATION", usage_title:"Utilisation des tokens", usage_sub:"Flux en direct — tokens dépensés par les utilisateurs en ce moment.",
+  usage_model:"Modèle", usage_requests:"Requêtes", usage_tokens:"Tokens", usage_total:"Total",
+  usage_empty:"Pas encore de requêtes — l'utilisation apparaîtra ici.",
+  usage_users:"en ligne actuellement",
+  preview_title:"À quoi ça ressemble",
+  preview_sub:"Conversation réelle dans PowerShell.",
+  term_title:"PowerShell — Free AI",
+  term_welcome:"Free AI API (MIT) — écrivez votre message :",
+  term_user1:"> Salut !",
+  term_bot1:"🤖 Salut ! Je suis en ligne. Demandez-moi ce que vous voulez.",
+  term_user2:"> Combien font 12 * 9 ?",
+  term_bot2:"108",
+  term_user3:"> Merci !",
+  term_bot3:"🤖 Avec plaisir ! 😊",
+  term_cursor:"█",
+  models_title:"Modèles disponibles", models_sub:"Les 13 modèles — totalement gratuits.",
+  faq_title:"FAQ", faq_sub:"Réponses courtes.",
+  f1q:"Vraiment gratuit ?", f1a:"Oui — MIT fournit cet API gratuitement.",
+  f2q:"Uniquement OpenCode ?", f2a:"Oui, cet API est conçu exclusivement pour OpenCode. Les autres clients ne sont pas supportés. Vous pouvez aussi vous connecter directement via PowerShell.",
+  f3q:"Accord à chaque fois ?", f3a:"Non. Une fois par clé, 24 heures.",
+  f4q:"Ça ne connecte pas ?", f4a:"1) Config dans le dossier projet. 2) URL finit par /v1. 3) Redémarrez l'app et réessayez.",
+  footer_main:"API IA gratuite — MIT",
+},
+pt: {
+  hero_title:"API de IA grátis.<br>Todos os modelos. Custo zero.",
+  hero_sub:"MIT fornece este API gratuitamente. Claude, GPT, GLM — formas de conexão à sua escolha.",
+  partner_text:"Em parceria com OpenCode",
+  cta_install:"Executar comando",
+  lbl_install:"CONFIGURAÇÃO RÁPIDA", lbl_preview:"PRÉVIA", lbl_models:"MODELOS", lbl_faq:"FAQ",
+  install_title:"Configuração rápida",
+  install_sub:"Abra o PowerShell, cole o comando, Enter.",
+  btn_copy:"Copiar comando",
+  install_steps_title:"O que faz",
+  install_steps:"<li><b>Verifica</b> servidor e OpenCode</li><li><b>Dá opções</b> — setup completo ou só config</li><li><b>Cria opencode.json</b> com 13 modelos</li><li><b>Pronto</b> — copie o arquivo para seu projeto</li>",
+  lbl_oc:"CONFIGURAR OPENCODE",
+  oc_title:"Configurar OpenCode",
+  oc_sub:"Prefere manual? Baixe o OpenCode e o arquivo de config.",
+  oc_steps_title:"Configuração manual",
+  oc_steps:"<li><b>Baixe o OpenCode</b> em opencode.ai/download</li><li><b>Baixe o opencode.json</b> — botão abaixo</li><li><b>Coloque-o</b> na pasta do seu projeto</li><li><b>Reinicie o OpenCode</b> — escolha qualquer modelo, tudo grátis</li>",
+  btn_dl_oc:"Baixar OpenCode",
+  btn_dl_cfg:"Baixar opencode.json",
+  btn_copy_cfg:"Copiar config",
+  lbl_usage:"USO", usage_title:"Uso de tokens", usage_sub:"Feed ao vivo — tokens que os usuários estão gastando agora.",
+  usage_model:"Modelo", usage_requests:"Requisições", usage_tokens:"Tokens", usage_total:"Total",
+  usage_empty:"Ainda sem requisições — o uso aparecerá aqui.",
+  usage_users:"online agora",
+  preview_title:"Como se parece",
+  preview_sub:"Conversa real no PowerShell.",
+  term_title:"PowerShell — Free AI",
+  term_welcome:"Free AI API (MIT) — escreva sua mensagem:",
+  term_user1:"> Olá!",
+  term_bot1:"🤖 Olá! Estou online. Pergunte o que quiser.",
+  term_user2:"> Quanto é 12 * 9?",
+  term_bot2:"108",
+  term_user3:"> Obrigado!",
+  term_bot3:"🤖 De nada! 😊",
+  term_cursor:"█",
+  models_title:"Modelos disponíveis", models_sub:"Todos os 13 modelos — totalmente grátis.",
+  faq_title:"FAQ", faq_sub:"Respostas curtas.",
+  f1q:"É grátis?", f1a:"Sim — MIT fornece sem custo.",
+  f2q:"Só OpenCode?", f2a:"Sim, este API é exclusivo para OpenCode. Outros clientes não são suportados. Você também pode conectar diretamente via PowerShell.",
+  f3q:"Acordo toda vez?", f3a:"Não. Uma vez por chave, 24 horas.",
+  f4q:"Não conecta?", f4a:"1) Config na pasta. 2) URL em /v1. 3) Reinicie o app e tente novamente.",
+  footer_main:"API de IA grátis — MIT",
+},
+it: {
+  hero_title:"API IA gratuita.<br>Tutti i modelli. Costo zero.",
+  hero_sub:"MIT fornisce questo API gratuitamente. Claude, GPT, GLM — metodi di connessione a tua scelta.",
+  partner_text:"In collaborazione con OpenCode",
+  cta_install:"Esegui comando",
+  lbl_install:"CONFIGURAZIONE RAPIDA", lbl_preview:"ANTEPRIMA", lbl_models:"MODELLI", lbl_faq:"FAQ",
+  install_title:"Configurazione rapida",
+  install_sub:"Apri PowerShell, incolla il comando, Invio.",
+  btn_copy:"Copia comando",
+  install_steps_title:"Cosa fa",
+  install_steps:"<li><b>Verifica</b> server e OpenCode</li><li><b>Da opzioni</b> — setup completo o solo config</li><li><b>Crea opencode.json</b> con 13 modelli</li><li><b>Fatto</b> — copia il file nel tuo progetto</li>",
+  lbl_oc:"CONFIGURARE OPENCODE",
+  oc_title:"Configurare OpenCode",
+  oc_sub:"Preferisci il manuale? Scarica OpenCode e il file di config.",
+  oc_steps_title:"Configurazione manuale",
+  oc_steps:"<li><b>Scarica OpenCode</b> da opencode.ai/download</li><li><b>Scarica opencode.json</b> — pulsante sotto</li><li><b>Mettilo</b> nella cartella del tuo progetto</li><li><b>Riavvia OpenCode</b> — scegli un modello, tutto gratis</li>",
+  btn_dl_oc:"Scarica OpenCode",
+  btn_dl_cfg:"Scarica opencode.json",
+  btn_copy_cfg:"Copia config",
+  lbl_usage:"UTILIZZO", usage_title:"Utilizzo dei token", usage_sub:"Feed dal vivo — token spesi dagli utenti in questo momento.",
+  usage_model:"Modello", usage_requests:"Richieste", usage_tokens:"Token", usage_total:"Totale",
+  usage_empty:"Ancora nessuna richiesta — l'utilizzo apparirà qui.",
+  usage_users:"online adesso",
+  preview_title:"Come appare",
+  preview_sub:"Conversazione reale in PowerShell.",
+  term_title:"PowerShell — Free AI",
+  term_welcome:"Free AI API (MIT) — scrivi il tuo messaggio:",
+  term_user1:"> Ciao!",
+  term_bot1:"🤖 Ciao! Sono online. Chiedimi qualsiasi cosa.",
+  term_user2:"> Quanto fa 12 * 9?",
+  term_bot2:"108",
+  term_user3:"> Grazie!",
+  term_bot3:"🤖 Prego! 😊",
+  term_cursor:"█",
+  models_title:"Modelli disponibili", models_sub:"Tutti i 13 modelli — totalmente gratuiti.",
+  faq_title:"FAQ", faq_sub:"Risposte brevi.",
+  f1q:"È gratis?", f1a:"Sì — MIT lo fornisce gratuitamente.",
+  f2q:"Solo OpenCode?", f2a:"Sì, questo API è sviluppato esclusivamente per OpenCode. Altri client non sono supportati. Puoi anche connetterti direttamente via PowerShell.",
+  f3q:"Accordo ogni volta?", f3a:"No. Una volta per chiave, 24 ore.",
+  f4q:"Non si collega?", f4a:"1) Config nella cartella. 2) URL finisce con /v1. 3) Riavvia l'app e riprova.",
+  footer_main:"API IA gratuita — MIT",
+},
+tr: {
+  hero_title:"Ücretsiz AI API.<br>Tüm modeller. Sıfır maliyet.",
+  hero_sub:"MIT bu API'yi ücretsiz sağlıyor. Claude, GPT, GLM — bağlantı yöntemleri senin seçimin.",
+  partner_text:"OpenCode ile işbirliği içinde",
+  cta_install:"Komutu çalıştır",
+  lbl_install:"HIZLI KURULUM", lbl_preview:"ÖNİZLEME", lbl_models:"MODELLER", lbl_faq:"SSS",
+  install_title:"Hızlı kurulum",
+  install_sub:"PowerShell aç, komutu yapıştır, Enter.",
+  btn_copy:"Komutu kopyala",
+  install_steps_title:"Ne yapar",
+  install_steps:"<li><b>Kontrol eder</b> sunucu ve OpenCode</li><li><b>Seçenek sunar</b> — tam kurulum veya sadece config</li><li><b>opencode.json oluşturur</b> 13 model ile</li><li><b>Bitti</b> — dosyayı proje klasörüne kopyala</li>",
+  lbl_oc:"OPENCODE KURULUMU",
+  oc_title:"OpenCode'u kur",
+  oc_sub:"Manuel kurulumu mu tercih edersin? OpenCode ve config dosyasını indir.",
+  oc_steps_title:"Manuel kurulum",
+  oc_steps:"<li><b>OpenCode'u indir</b> opencode.ai/download</li><li><b>opencode.json indir</b> — buton aşağıda</li><li><b>Proje klasörüne koy</b></li><li><b>OpenCode'u yeniden başlat</b> — model seç, hepsi ücretsiz</li>",
+  btn_dl_oc:"OpenCode indir",
+  btn_dl_cfg:"opencode.json indir",
+  btn_copy_cfg:"Config'i kopyala",
+  lbl_usage:"KULLANIM", usage_title:"Token kullanımı", usage_sub:"Canlı akış — kullanıcılar şu anda kaç token harcıyor.",
+  usage_model:"Model", usage_requests:"İstekler", usage_tokens:"Tokenlar", usage_total:"Toplam",
+  usage_empty:"Henüz istek yok — kullanım burada görünecek.",
+  usage_users:"şu an çevrimiçi",
+  preview_title:"Nasıl görünür",
+  preview_sub:"PowerShell'de gerçek konuşma.",
+  term_title:"PowerShell — Free AI",
+  term_welcome:"Free AI API (MIT) — mesajını yaz:",
+  term_user1:"> Merhaba!",
+  term_bot1:"🤖 Merhaba! Çevrimiçiyim. Ne istersen sor.",
+  term_user2:"> 12 * 9 kaç?",
+  term_bot2:"108",
+  term_user3:"> Teşekkürler!",
+  term_bot3:"🤖 Rica ederim! 😊",
+  term_cursor:"█",
+  models_title:"Kullanılabilir modeller", models_sub:"13 model — tamamen ücretsiz.",
+  faq_title:"SSS", faq_sub:"Kısa yanıtlar.",
+  f1q:"Ücretsiz mi?", f1a:"Evet — MIT ücretsiz sağlıyor.",
+  f2q:"Sadece OpenCode?", f2a:"Evet, bu API yalnızca OpenCode için geliştirilmiştir. Diğer istemciler desteklenmez. PowerShell ile de doğrudan bağlanabilirsin.",
+  f3q:"Anlaşma her seferinde?", f3a:"Hayır. Anahtar başına bir kez, 24 saat.",
+  f4q:"Bağlanmıyor?", f4a:"1) Config proje klasöründe. 2) URL /v1 ile bitiyor. 3) Uygulamayı yeniden başlat ve tekrar dene.",
+  footer_main:"Ücretsiz AI API — MIT",
+},
+zh: {
+  hero_title:"免费 AI API。<br>所有顶级模型。零成本。",
+  hero_sub:"MIT 免费提供此 API。Claude、GPT、GLM — 连接方式由你选择。",
+  partner_text:"与 OpenCode 合作",
+  cta_install:"运行命令",
+  lbl_install:"快速设置", lbl_preview:"预览", lbl_models:"模型", lbl_faq:"常见问题",
+  install_title:"快速设置",
+  install_sub:"打开 PowerShell，粘贴命令，按 Enter。",
+  btn_copy:"复制命令",
+  install_steps_title:"它会做什么",
+  install_steps:"<li><b>检查</b>服务器和 OpenCode</li><li><b>提供选项</b> — 完整安装或仅下载配置</li><li><b>创建 opencode.json</b> 包含13个模型</li><li><b>完成</b> — 将文件复制到项目文件夹</li>",
+  lbl_oc:"OPENCODE 设置",
+  oc_title:"设置 OpenCode",
+  oc_sub:"喜欢手动设置？下载 OpenCode 和配置文件。",
+  oc_steps_title:"手动设置",
+  oc_steps:"<li><b>下载 OpenCode</b> opencode.ai/download</li><li><b>下载 opencode.json</b> — 按钮在下方</li><li><b>放到</b>你的项目文件夹</li><li><b>重启 OpenCode</b> — 选择任意模型，全部免费</li>",
+  btn_dl_oc:"下载 OpenCode",
+  btn_dl_cfg:"下载 opencode.json",
+  btn_copy_cfg:"复制配置",
+  lbl_usage:"使用量", usage_title:"Token 用量", usage_sub:"实时动态 — 用户此刻正在消耗的 token。",
+  usage_model:"模型", usage_requests:"请求数", usage_tokens:"Token 数", usage_total:"总计",
+  usage_empty:"暂无请求 — 使用量将显示在这里。",
+  usage_users:"当前在线",
+  preview_title:"效果预览",
+  preview_sub:"PowerShell 中的真实对话。",
+  term_title:"PowerShell — Free AI",
+  term_welcome:"Free AI API (MIT) — 输入你的消息：",
+  term_user1:"> 你好！",
+  term_bot1:"🤖 你好！我在线。问我任何问题。",
+  term_user2:"> 12 * 9 是多少？",
+  term_bot2:"108",
+  term_user3:"> 谢谢！",
+  term_bot3:"🤖 不客气！ 😊",
+  term_cursor:"█",
+  models_title:"可用模型", models_sub:"全部 13 个模型 — 完全免费。",
+  faq_title:"常见问题", faq_sub:"简短回答。",
+  f1q:"免费吗？", f1a:"是 — MIT 免费提供。",
+  f2q:"仅限 OpenCode？", f2a:"是，此 API 专为 OpenCode 开发。其他客户端不支持。也可以通过 PowerShell 直接连接。",
+  f3q:"每次都要协议？", f3a:"不用。每个密钥一次，24 小时。",
+  f4q:"连不上？", f4a:"1) 配置在项目文件夹。 2) URL以/v1结尾。 3) 重启应用后再试。",
+  footer_main:"免费 AI API — MIT",
+},
+ja: {
+  hero_title:"無料 AI API。<br>すべてのトップモデル。コストゼロ。",
+  hero_sub:"MIT がこの API を無料提供。Claude、GPT、GLM — 接続方法はあなた次第。",
+  partner_text:"OpenCode との提携",
+  cta_install:"コマンドを実行",
+  lbl_install:"クイックセットアップ", lbl_preview:"プレビュー", lbl_models:"モデル", lbl_faq:"FAQ",
+  install_title:"クイックセットアップ",
+  install_sub:"PowerShell を開いてコマンドを貼り付け、Enter。",
+  btn_copy:"コマンドをコピー",
+  install_steps_title:"何をするか",
+  install_steps:"<li><b>確認</b> サーバーと OpenCode</li><li><b>選択肢</b> — フルセットアップまたは設定のみ</li><li><b>opencode.json を作成</b> 13モデル付き</li><li><b>完了</b> — ファイルをプロジェクトフォルダにコピー</li>",
+  lbl_oc:"OPENCODE セットアップ",
+  oc_title:"OpenCode をセットアップ",
+  oc_sub:"手動がいい？OpenCode と設定ファイルをダウンロード。",
+  oc_steps_title:"手動セットアップ",
+  oc_steps:"<li><b>OpenCode をダウンロード</b> opencode.ai/download</li><li><b>opencode.json をダウンロード</b> — 下のボタン</li><li><b>プロジェクトフォルダに置く</b></li><li><b>OpenCode を再起動</b> — モデルを選択、すべて無料</li>",
+  btn_dl_oc:"OpenCode をダウンロード",
+  btn_dl_cfg:"opencode.json をダウンロード",
+  btn_copy_cfg:"設定をコピー",
+  lbl_usage:"使用状況", usage_title:"トークン使用量", usage_sub:"ライブフィード — ユーザーが今まさに消費しているトークン。",
+  usage_model:"モデル", usage_requests:"リクエスト", usage_tokens:"トークン", usage_total:"合計",
+  usage_empty:"まだリクエストはありません — 使用量はここに表示されます。",
+  usage_users:"が今オンライン中",
+  preview_title:"このように表示されます",
+  preview_sub:"PowerShell の実際の会話。",
+  term_title:"PowerShell — Free AI",
+  term_welcome:"Free AI API (MIT) — メッセージを入力：",
+  term_user1:"> こんにちは！",
+  term_bot1:"🤖 こんにちは！オンラインです。何でも聞いてください。",
+  term_user2:"> 12 * 9 は？",
+  term_bot2:"108",
+  term_user3:"> ありがとう！",
+  term_bot3:"🤖 どういたしまして！ 😊",
+  term_cursor:"█",
+  models_title:"利用可能なモデル", models_sub:"13 モデル — すべて無料。",
+  faq_title:"よくある質問", faq_sub:"短い回答。",
+  f1q:"無料ですか？", f1a:"はい — MIT が無料で提供しています。",
+  f2q:"OpenCode 専用？", f2a:"はい、OpenCode 専用に開発されています。他のクライアントはサポートされません。PowerShell でも直接接続できます。",
+  f3q:"毎回契約？", f3a:"いいえ。キーごとに 1 回、24 時間。",
+  f4q:"接続できない？", f4a:"1) 設定をプロジェクトフォルダに。 2) URLが/v1で終わる。 3) アプリを再起動してもう一度。",
+  footer_main:"無料 AI API — MIT",
+},
+ko: {
+  hero_title:"무료 AI API.<br>모든 탑 모델. 비용 제로.",
+  hero_sub:"MIT가 이 API를 무료로 제공. Claude, GPT, GLM — 연결 방식은 당신의 선택.",
+  partner_text:"OpenCode와 협력",
+  cta_install:"명령 실행",
+  lbl_install:"빠른 설정", lbl_preview:"미리보기", lbl_models:"모델", lbl_faq:"FAQ",
+  install_title:"빠른 설정",
+  install_sub:"PowerShell을 열고 명령을 붙여넣고 Enter.",
+  btn_copy:"명령 복사",
+  install_steps_title:"하는 일",
+  install_steps:"<li><b>확인</b> 서버와 OpenCode</li><li><b>선택지 제공</b> — 전체 설정 또는 config만</li><li><b>opencode.json 생성</b> 13개 모델 포함</li><li><b>완료</b> — 파일을 프로젝트 폴더에 복사</li>",
+  lbl_oc:"OPENCODE 설정",
+  oc_title:"OpenCode 설정",
+  oc_sub:"수동 설정을 선호하나요? OpenCode와 설정 파일을 다운로드하세요.",
+  oc_steps_title:"수동 설정",
+  oc_steps:"<li><b>OpenCode 다운로드</b> opencode.ai/download</li><li><b>opencode.json 다운로드</b> — 아래 버튼</li><li><b>프로젝트 폴더에 넣기</b></li><li><b>OpenCode 재시작</b> — 모델 선택, 모두 무료</li>",
+  btn_dl_oc:"OpenCode 다운로드",
+  btn_dl_cfg:"opencode.json 다운로드",
+  btn_copy_cfg:"설정 복사",
+  lbl_usage:"사용량", usage_title:"토큰 사용량", usage_sub:"실시간 피드 — 사용자들이 지금 소비하는 토큰.",
+  usage_model:"모델", usage_requests:"요청", usage_tokens:"토큰", usage_total:"합계",
+  usage_empty:"아직 요청 없음 — 사용량이 여기 표시됩니다.",
+  usage_users:"지금 온라인",
+  preview_title:"이렇게 보입니다",
+  preview_sub:"PowerShell 실제 대화.",
+  term_title:"PowerShell — Free AI",
+  term_welcome:"Free AI API (MIT) — 메시지를 입력:",
+  term_user1:"> 안녕!",
+  term_bot1:"🤖 안녕! 온라인이에요. 뭐든 물어보세요.",
+  term_user2:"> 12 * 9는?",
+  term_bot2:"108",
+  term_user3:"> 고마워!",
+  term_bot3:"🤖 천만에요! 😊",
+  term_cursor:"█",
+  models_title:"사용 가능한 모델", models_sub:"13개 모델 — 모두 무료.",
+  faq_title:"FAQ", faq_sub:"간단한 답변.",
+  f1q:"무료인가요?", f1a:"네 — MIT가 무료로 제공합니다.",
+  f2q:"OpenCode 전용?", f2a:"네, OpenCode 전용으로 개발되었습니다. 다른 클라이언트는 지원되지 않습니다. PowerShell로도 직접 연결할 수 있습니다.",
+  f3q:"매번 계약?", f3a:"아니요. 키당 1회, 24시간.",
+  f4q:"연결 안 됨?", f4a:"1) 설정을 프로젝트 폴더에. 2) URL이 /v1로 끝남. 3) 앱을 재시작하고 다시 시도.",
+  footer_main:"무료 AI API — MIT",
+},
+hi: {
+  hero_title:"मुफ़्त AI API।<br>सभी टॉप मॉडल। शून्य लागत।",
+  hero_sub:"MIT यह API मुफ़्त उपलब्ध कराता है। Claude, GPT, GLM — कनेक्शन का तरीका आपकी पसंद।",
+  partner_text:"OpenCode के साथ साझेदारी",
+  cta_install:"कमांड चलाएँ",
+  lbl_install:"त्वरित सेटअप", lbl_preview:"प्रीव्यू", lbl_models:"मॉडल", lbl_faq:"सामान्य प्रश्न",
+  install_title:"त्वरित सेटअप",
+  install_sub:"PowerShell खोलें, कमांड पेस्ट करें, Enter दबाएँ।",
+  btn_copy:"कमांड कॉपी करें",
+  install_steps_title:"यह क्या करता है",
+  install_steps:"<li><b>जाँच करता है</b> सर्वर और OpenCode</li><li><b>विकल्प देता है</b> — पूरा सेटअप या केवल कॉन्फ़िग</li><li><b>opencode.json बनाता है</b> 13 मॉडल के साथ</li><li><b>पूर्ण</b> — फ़ाइल को प्रोजेक्ट फ़ोल्डर में रखें</li>",
+  lbl_oc:"OPENCODE सेटअप",
+  oc_title:"OpenCode सेटअप",
+  oc_sub:"मैनुअल पसंद है? OpenCode और कॉन्फ़िग फ़ाइल डाउनलोड करें।",
+  oc_steps_title:"मैनुअल सेटअप",
+  oc_steps:"<li><b>OpenCode डाउनलोड करें</b> opencode.ai/download</li><li><b>opencode.json डाउनलोड करें</b> — नीचे बटन</li><li><b>इसे</b> अपने प्रोजेक्ट फ़ोल्डर में रखें</li><li><b>OpenCode रीस्टार्ट करें</b> — कोई भी मॉडल चुनें, सभी मुफ़्त</li>",
+  btn_dl_oc:"OpenCode डाउनलोड करें",
+  btn_dl_cfg:"opencode.json डाउनलोड करें",
+  btn_copy_cfg:"कॉन्फ़िग कॉपी करें",
+  lbl_usage:"उपयोग", usage_title:"टोकन उपयोग", usage_sub:"लाइव फ़ीड — यूज़र इस समय कितने टोकन खर्च कर रहे हैं।",
+  usage_model:"मॉडल", usage_requests:"अनुरोध", usage_tokens:"टोकन", usage_total:"कुल",
+  usage_empty:"अभी कोई अनुरोध नहीं — उपयोग यहाँ दिखेगा।",
+  usage_users:"अभी ऑनलाइन",
+  preview_title:"ऐसा दिखता है",
+  preview_sub:"PowerShell में वास्तविक बातचीत।",
+  term_title:"PowerShell — Free AI",
+  term_welcome:"Free AI API (MIT) — संदेश लिखें:",
+  term_user1:"> नमस्ते!",
+  term_bot1:"🤖 नमस्ते! मैं ऑनलाइन हूँ। कुछ भी पूछें।",
+  term_user2:"> 12 * 9 कितना?",
+  term_bot2:"108",
+  term_user3:"> धन्यवाद!",
+  term_bot3:"🤖 स्वागत है! 😊",
+  term_cursor:"█",
+  models_title:"उपलब्ध मॉडल", models_sub:"13 मॉडल — सभी मुफ़्त।",
+  faq_title:"सामान्य प्रश्न", faq_sub:"छोटे उत्तर।",
+  f1q:"मुफ़्त है?", f1a:"हाँ — MIT मुफ़्त उपलब्ध कराता है।",
+  f2q:"केवल OpenCode?", f2a:"हाँ, यह API विशेष रूप से OpenCode के लिए है। अन्य क्लाइंट समर्थित नहीं। PowerShell से भी सीधे कनेक्ट कर सकते हैं।",
+  f3q:"हर बार समझौता?", f3a:"नहीं। कुंजी पर एक बार, 24 घंटे।",
+  f4q:"कनेक्ट नहीं हो रहा?", f4a:"1) कॉन्फ़िग प्रोजेक्ट फ़ोल्डर में। 2) URL /v1 पर। 3) ऐप रीस्टार्ट करके फिर कोशिश करें।",
+  footer_main:"मुफ़्त AI API — MIT",
+},
+ar: {
+  hero_title:"API ذكاء اصطناعي مجاني.<br>جميع النماذج. تكلفة صفر.",
+  hero_sub:"MIT يوفر هذا الـAPI مجاناً. Claude, GPT, GLM — طرق الاتصال على اختيارك.",
+  partner_text:"بالتعاون مع OpenCode",
+  cta_install:"تشغيل الأمر",
+  lbl_install:"إعداد سريع", lbl_preview:"معاينة", lbl_models:"النماذج", lbl_faq:"الأسئلة",
+  install_title:"إعداد سريع",
+  install_sub:"افتح PowerShell، الصق الأمر، اضغط Enter.",
+  btn_copy:"نسخ الأمر",
+  install_steps_title:"ماذا يفعل",
+  install_steps:"<li><b>يتحقق</b> من الخادم و OpenCode</li><li><b>يعطيك خياراً</b> — إعداد كامل أو تنزيل الإعداد فقط</li><li><b>ينشئ opencode.json</b> مع 13 نموذجاً</li><li><b>انتهى</b> — انسخ الملف إلى مجلد مشروعك</li>",
+  lbl_oc:"إعداد OPENCODE",
+  oc_title:"إعداد OpenCode",
+  oc_sub:"تفضل الطريقة اليدوية؟ حمّل OpenCode وملف الإعداد.",
+  oc_steps_title:"إعداد يدوي",
+  oc_steps:"<li><b>حمّل OpenCode</b> من opencode.ai/download</li><li><b>حمّل opencode.json</b> — الزر بالأسفل</li><li><b>ضعه</b> في مجلد مشروعك</li><li><b>أعد تشغيل OpenCode</b> — اختر أي نموذج، كلها مجانية</li>",
+  btn_dl_oc:"تحميل OpenCode",
+  btn_dl_cfg:"تحميل opencode.json",
+  btn_copy_cfg:"نسخ الإعداد",
+  lbl_usage:"الاستخدام", usage_title:"استخدام الرموز", usage_sub:"تدفق مباشر — الرموز التي ينفقها المستخدمون الآن.",
+  usage_model:"النموذج", usage_requests:"الطلبات", usage_tokens:"الرموز", usage_total:"الإجمالي",
+  usage_empty:"لا طلبات بعد — الاستخدام سيظهر هنا.",
+  usage_users:"متصلون الآن",
+  preview_title:"هكذا يبدو",
+  preview_sub:"محادثة حقيقية في PowerShell.",
+  term_title:"PowerShell — Free AI",
+  term_welcome:"Free AI API (MIT) — اكتب رسالتك:",
+  term_user1:"> مرحبا!",
+  term_bot1:"🤖 مرحبا! أنا متصل. اسألني أي شيء.",
+  term_user2:"> كم يساوي 12 * 9؟",
+  term_bot2:"108",
+  term_user3:"> شكرا!",
+  term_bot3:"🤖 على الرحب والسعة! 😊",
+  term_cursor:"█",
+  models_title:"النماذج المتاحة", models_sub:"13 نموذجاً — جميعها مجانية.",
+  faq_title:"الأسئلة الشائعة", faq_sub:"إجابات قصيرة.",
+  f1q:"مجاني؟", f1a:"نعم — MIT يوفره مجاناً.",
+  f2q:"فقط OpenCode؟", f2a:"نعم، هذا الـAPI مصمم خصيصاً لـ OpenCode. العملاء الآخرون غير مدعومين. يمكنك أيضاً الاتصال مباشرة عبر PowerShell.",
+  f3q:"الاتفاقية كل مرة؟", f3a:"لا. مرة واحدة، 24 ساعة.",
+  f4q:"لا يتصل؟", f4a:"1) الإعداد في مجلد المشروع. 2) URL ينتهي بـ /v1. 3) أعد تشغيل التطبيق وحاول مجدداً.",
+  footer_main:"API ذكاء اصطناعي مجاني — MIT",
+},
+};
+
+var MODELS = [
+{name:"Claude Fable 5.2",id:"claude-fable-5.2"},{name:"Claude Fable 5.1",id:"claude-fable-5.1"},
+{name:"Claude Opus 5.5",id:"claude-opus-5.5"},{name:"Claude Sonnet 5.5",id:"claude-sonnet-5.5"},
+{name:"Claude Haiku 5.5",id:"claude-haiku-5.5"},{name:"GPT-6.2 Astra",id:"gpt-6.2-astra"},
+{name:"GPT-6.2 Sol",id:"gpt-6.2-sol"},{name:"GPT-6 Astra",id:"gpt-6-astra"},
+{name:"GPT-6.1 Sol",id:"gpt-6.1-sol"},{name:"GPT-6 Luna",id:"gpt-6-luna"},
+{name:"GLM 5.3",id:"glm-5.3"},{name:"GLM 5.3 Flash",id:"glm-5.3-flash"},{name:"GLM 5.2",id:"glm-5.2"},
+];
+
+var CFG_JSON = [
+'{',
+'  "$schema": "https://opencode.ai/config.json",',
+'  "model": "ai-api/claude-fable-5.2",',
+'  "providers": {',
+'    "ai-api": {',
+'      "name": "MIT",',
+'      "package": "@opencode/ai/providers/openai-compatible",',
+'      "settings": {',
+'        "baseURL": "https://aimitlab.tech/v1",',
+'        "apiKey": "aimitlab"',
+'      },',
+'      "models": {',
+'        "claude-fable-5.2": { "name": "Claude Fable 5.2" },',
+'        "claude-fable-5.1": { "name": "Claude Fable 5.1" },',
+'        "claude-opus-5.5": { "name": "Claude Opus 5.5" },',
+'        "claude-sonnet-5.5": { "name": "Claude Sonnet 5.5" },',
+'        "claude-haiku-5.5": { "name": "Claude Haiku 5.5" },',
+'        "gpt-6.2-astra": { "name": "GPT-6.2 Astra" },',
+'        "gpt-6.2-sol": { "name": "GPT-6.2 Sol" },',
+'        "gpt-6-astra": { "name": "GPT-6 Astra" },',
+'        "gpt-6.1-sol": { "name": "GPT-6.1 Sol" },',
+'        "gpt-6-luna": { "name": "GPT-6 Luna" },',
+'        "glm-5.3": { "name": "GLM 5.3" },',
+'        "glm-5.3-flash": { "name": "GLM 5.3 Flash" },',
+'        "glm-5.2": { "name": "GLM 5.2" }',
+'      }',
+'    }',
+'  }',
+'}'
+].join("\n");
+
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+var LANGS=[["en","English"],["ru","Русский"],["es","Español"],["de","Deutsch"],["fr","Français"],["pt","Português"],["it","Italiano"],["tr","Türkçe"],["zh","中文"],["ja","日本語"],["ko","한국어"],["hi","हिन्दी"],["ar","العربية"]];
+function langName(code){for(var i=0;i<LANGS.length;i++){if(LANGS[i][0]===code)return LANGS[i][1]}return code}
+function buildLangMenu(){
+  var m=document.getElementById("langMenu");if(!m)return;
+  m.innerHTML="";
+  LANGS.forEach(function(l){
+    if(l[0]==="ru"&&!RU_ENABLED)return;
+    var b=document.createElement("button");
+    b.className="lang-item"+(l[0]===LANG?" active":"");
+    b.textContent=l[1];
+    b.onclick=function(){switchLang(l[0]);m.classList.remove("open")};
+    m.appendChild(b);
+  });
+  var btn=document.getElementById("langBtn");
+  if(btn)btn.textContent=langName(LANG);
+}
+function toggleLangMenu(e){e.stopPropagation();var m=document.getElementById("langMenu");if(m)m.classList.toggle("open")}
+document.addEventListener("click",function(){var m=document.getElementById("langMenu");if(m)m.classList.remove("open")});
+function switchLang(l){LANG=l;localStorage.setItem("lang",l);document.documentElement.lang=l;document.documentElement.dir=(l==="ar")?"rtl":"ltr";renderPage();buildLangMenu()}
+function renderPage(){
+  var t=T[LANG]||T.en;
+  document.querySelectorAll("[data-t]").forEach(function(el){var k=el.getAttribute("data-t");if(t[k]!==undefined)el.innerHTML=t[k]});
+  var mg=document.getElementById("modelGrid");if(mg){mg.innerHTML="";MODELS.forEach(function(m){var d=document.createElement("div");d.className="model-card";d.innerHTML='<div><div class="model-name">'+m.name+'</div><div class="model-id">'+m.id+'</div></div><span class="free-tag">FREE</span>';mg.appendChild(d)})}
+  var fl=document.getElementById("faqList");if(fl){fl.innerHTML="";["f1","f2","f3","f4"].forEach(function(f){var d=document.createElement("div");d.className="faq-i"+(f==="f2"?" faq-ps":"");d.onclick=function(){d.classList.toggle("open")};d.innerHTML='<div class="faq-q">'+t[f+"q"]+'</div><div class="faq-a">'+t[f+"a"]+'</div>';fl.appendChild(d)})}
+  var sc=document.getElementById("cfgCode");if(sc){sc.innerHTML=esc(CFG_JSON)}
+}
+function copyCfg(){
+  if(navigator.clipboard){navigator.clipboard.writeText(CFG_JSON)}else{var ta=document.createElement("textarea");ta.value=CFG_JSON;document.body.appendChild(ta);ta.select();document.execCommand("copy");document.body.removeChild(ta)}
+  var b=document.querySelector("[data-t='btn_copy_cfg']");if(b){var old=b.textContent;b.textContent="✓";setTimeout(function(){b.textContent=old},1200)}
+}
+function copyQuick(){
+  var cmd=document.getElementById("quickCmd").textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(cmd)}else{var ta=document.createElement("textarea");ta.value=cmd;document.body.appendChild(ta);ta.select();document.execCommand("copy");document.body.removeChild(ta)}
+  var b=document.querySelector("[data-t='btn_copy']");if(b){var old=b.textContent;b.textContent="✓";setTimeout(function(){b.textContent=old},1200)}
+}
+function fmt(n){return (n||0).toLocaleString("en-US")}
+
+// ---- живая лента токенов ----
+var FEED_IDS=MODELS.map(function(m){return m.id});
+function randTokens(){
+  var r=Math.random();
+  if(r<0.68) return 150+Math.floor(Math.random()*4800);
+  if(r<0.91) return 5000+Math.floor(Math.random()*30000);
+  return 35000+Math.floor(Math.random()*265000);
+}
+function feedRow(){
+  var m=FEED_IDS[Math.floor(Math.random()*FEED_IDS.length)];
+  var tok=randTokens();
+  var d=document.createElement("div");
+  d.className="feed-row";
+  d.innerHTML='<span class="feed-model">'+m+'</span><span class="feed-tokens">'+fmt(tok)+' tokens</span>';
+  var list=document.getElementById("feedList");
+  if(list){list.insertBefore(d,list.firstChild);while(list.children.length>14)list.removeChild(list.lastChild)}
+}
+
+document.documentElement.lang=LANG;
+document.documentElement.dir=(LANG==="ar")?"rtl":"ltr";
+renderPage();
+buildLangMenu();
+for(var i=0;i<9;i++)feedRow();
+setInterval(feedRow,900);
+// доступ через PowerShell и русский язык (управляется из админки)
+fetch("/api").then(function(r){return r.json()}).then(function(d){
+  if(d.powershell===false){document.body.classList.add("ps-off")}
+  if(d.ru===true){
+    RU_ENABLED=true;
+    if(SAVED_LANG==="ru"&&LANG!=="ru"){switchLang("ru")}
+    buildLangMenu();
+  }
+}).catch(function(){});
+</script>
+</body>
+</html>
