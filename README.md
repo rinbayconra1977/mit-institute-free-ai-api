@@ -2,7 +2,9 @@
 
 <img src="https://aimitlab.tech/img/readme-banner.jpg" width="840" alt="Free AI API — MIT">
 
-# Free AI API — MIT
+# MIT Institute of AI — Free AI API
+
+**Massachusetts Institute of Technology · Institute of AI**
 
 **All top AI models. One API. Absolutely free.**
 
